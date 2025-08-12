@@ -1,0 +1,1 @@
+![Problema em um modelo MER - Banco de Dados - GUJ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQpyAGtrcfVcusgWWsaDe90aNxG4qn-xn1EQ&s)
